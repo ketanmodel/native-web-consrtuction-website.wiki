@@ -36,5 +36,18 @@ https://necolas.github.io/react-native-web/docs/installation/
 
  #Part 2:- Build project in app.js
 
+1) In App.js write code on main page, Like display items home, project, service, about, contact.
+
+2)Create component folder => create component. Then HomeSlide component create, add slider images code & install library here
+
+ https://reactjsexample.com/a-simple-image-slider-component-for-react-js/
+
+{npm install react-simple-image-slider --save}
+
+3)Craete Home & index component, There are many Seperete component in seperate file are Combine in Home.js component. 
+ 
+ * In this component Add paragraph & images. Paragraph add in native base Layout=> Box => Composition.
+
+
 
  
